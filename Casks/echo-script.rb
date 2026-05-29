@@ -1,6 +1,6 @@
 cask "echo-script" do
-  version "0.1.6"
-  sha256 "29e1b93a97e4491b3cc3b7c374cfea2b8c9e6f3deed2818912d8ff16373b8701"
+  version "0.1.7"
+  sha256 "3b1e4d04ce5a704980cd87534a640a941c61555376ee362639a3563e6ed481ff"
 
   url "https://github.com/cresenciof/echo-script/releases/download/v#{version}/Echo.Script_#{version}_aarch64.dmg",
       verified: "github.com/cresenciof/echo-script/"
